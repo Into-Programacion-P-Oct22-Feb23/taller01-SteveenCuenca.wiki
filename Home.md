@@ -1,1 +1,1 @@
-Welcome to the taller01-SteveenCuenca wiki!
+**Proceso de instalación y configuración del entorno virtual.**
