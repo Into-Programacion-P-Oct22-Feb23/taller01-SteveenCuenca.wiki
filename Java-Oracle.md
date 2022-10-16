@@ -11,7 +11,7 @@
 ![2022-10-15 (2)](https://user-images.githubusercontent.com/115649560/196019484-da889138-676d-4b0f-9688-1b9864de5bb2.png)
 
 
-**3.** _Instalación_ de la versión java previamente descargada.
+**3.** _Instalación_ de la versión **Java** previamente descargada.
 
 ![2022-10-15 (4)](https://user-images.githubusercontent.com/115649560/196019501-f6f26ef9-51e8-460b-96fe-b28a7bbd431d.png)
 
