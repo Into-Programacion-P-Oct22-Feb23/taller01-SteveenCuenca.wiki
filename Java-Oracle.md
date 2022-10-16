@@ -1,6 +1,6 @@
-**Proceso de instalacion de _JAVA_**
+**Proceso de instalacion de _JAVA_**.
 
-**1.** _Búsqueda_ de la página oficial de **Java oracle**
+**1.** _Búsqueda_ de la página oficial de **Java oracle**.
  
 ![2022-10-15](https://user-images.githubusercontent.com/115649560/196019318-da99512a-5787-455c-ab47-715e19c721f1.png)
 
