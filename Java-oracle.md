@@ -1,4 +1,4 @@
-**Proceso de instalacionde java**
+**Proceso de instalacion de java**
 
 **1.** _Busqueda_ de la página oficial de **Java oracle**
  
