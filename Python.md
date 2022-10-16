@@ -1,4 +1,4 @@
-**Proceso de instalacion de _PYTHON_**
+**Proceso de instalación de _PYTHON_**
 
 **1.** _Búsqueda_ de la página oficial de **Python** para su descarga.
 
@@ -8,7 +8,7 @@
 
 ![pythondowload](https://user-images.githubusercontent.com/115649560/196061691-fd0f5d8d-a59c-4ec2-9b82-4ab47cf737d9.jpg)
 
-**3.** _Instalacion_ de **Python**
+**3.** _Instalación_ de **Python**
 
 ![2022-10-15 (12)](https://user-images.githubusercontent.com/115649560/196061768-3c090b54-cac9-4d09-b9ab-af477a3b3785.png)
 
