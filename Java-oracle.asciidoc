@@ -1,7 +1,7 @@
 **Proceso de instalación de JAVA**
 
 **1.** _Busqueda_ de la página oficial de la descarga.  
-![Imagen de WhatsApp 2022-10-15 a las 19 26 33](https://user-images.githubusercontent.com/115649560/196018695-f9197756-2378-4807-8c20-0e0c7f9da89e.jpg)
+![](https://user-images.githubusercontent.com/115649560/196018695-f9197756-2378-4807-8c20-0e0c7f9da89e.jpg)
 
 **2.** _Ubicación_ de la versión java que se desea instalar. 
 ![Imagen de WhatsApp 2022-10-15 a las 19 31 36](https://user-images.githubusercontent.com/115649560/196018723-e17d8b9f-ceb5-4d57-be16-52222a8328c0.jpg)
