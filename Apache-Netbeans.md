@@ -1,6 +1,6 @@
-**Proceso de instalacion de _APACHE NETBEANS_**
+**Proceso de instalacion de _APACHE NETBEANS_**.
 
-**1.** _Búsqueda_ de la página en la que se hará la descarga del programa **Netbeans**
+**1.** _Búsqueda_ de la página en la que se hará la descarga del programa **Netbeans**.
 
 ![2022-10-15 (5)](https://user-images.githubusercontent.com/115649560/196060810-43bff83b-67d5-4ea6-b298-0009d1c7f1d0.png)
 
@@ -10,7 +10,7 @@
 
 ![2022-10-15 (8)](https://user-images.githubusercontent.com/115649560/196061110-218873b0-f7be-46ea-9828-33dc169a2088.png)
 
-**3.** _Instalación_ de **Apache netbeas**
+**3.** _Instalación_ de **Apache netbeas**.
 
 ![apachenetbeans](https://user-images.githubusercontent.com/115649560/196061189-e4c3e4ca-fed3-4d91-9b32-dbb852f361ac.jpg)
 
